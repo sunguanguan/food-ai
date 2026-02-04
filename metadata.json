@@ -1,0 +1,7 @@
+{
+  "name": "NutriTrack AI",
+  "description": "A comprehensive calorie and nutrition tracking application featuring AI-powered food identification and detailed dietary insights.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
